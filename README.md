@@ -1,14 +1,14 @@
 # Hi, I'm Suhana Shikalgar 👋
 
-### AI/ML Engineer • Software Developer • Applied AI Enthusiast
+### Software Developer | Computer Science (AI & ML) Undergraduate
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+practical+software+solutions;Exploring+Applied+AI+and+Machine+Learning;Turning+data+into+useful+insights;Learning%2C+building%2C+and+shipping" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+reliable+software+and+useful+products;Java+%7C+Python+%7C+JavaScript+%7C+SQL;Exploring+backend+engineering+and+Applied+AI;Learning+by+building%2C+testing%2C+and+shipping" alt="Developer introduction" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/suhana-shikalgar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/suhanashikalgar"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:suhanashikalgar024@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -17,92 +17,87 @@
 
 I'm a Computer Science undergraduate specializing in **Artificial Intelligence and Machine Learning** at **DKTE's Textile and Engineering Institute**, graduating in **2027**.
 
-I enjoy building practical applications, experimenting with AI/ML workflows, and using software to solve real-world problems.
+My primary interest is **software development and backend engineering**. I enjoy turning requirements into working applications, understanding how systems fit together, and improving code through testing and iteration. My AI/ML background helps me build data-driven features and explore applied AI.
 
-- 🔭 Currently exploring **Applied AI, Agentic AI, sentiment analysis, and predictive modelling**.
-- 🧠 Interested in **AI/ML engineering and software development**.
-- 💻 Building with Python, Java, SQL, and web technologies.
-- 🌱 Continuously improving my skills through hands-on projects.
-- 🤝 Open to internships, collaborative projects, and entry-level opportunities.
+- 💻 Interested in **Software Developer / SDE internships** and entry-level opportunities.
+- 🧩 Building with **Java, Python, JavaScript, SQL and web technologies**.
+- ⚙️ Exploring backend APIs, databases, software architecture and developer tooling.
+- 🤖 Applying AI/ML in practical projects where it adds value.
+- 🤝 Open to internships, collaborative projects and open-source contributions.
 
----
-
-## Tech Stack
+## Core Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,html,css,react,nodejs,mysql,git,github,vscode,docker,linux&perline=8" alt="Technology stack" />
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts,html,css,react,nodejs,express,mysql,git,github,docker,vscode&perline=7" alt="Core development skills" />
 </p>
 
-**AI / Data:** Python, Pandas, NumPy, scikit-learn, OpenCV, MediaPipe, Jupyter Notebook  
-**Development:** Java, JavaScript, HTML, CSS, React, Node.js  
-**Tools:** Git, GitHub, VS Code, MySQL, Docker
-
----
+| Area | Technologies |
+|---|---|
+| Programming | Java, Python, JavaScript |
+| Web development | HTML, CSS, React, Node.js, Express |
+| Databases | SQL, MySQL |
+| Developer tools | Git, GitHub, VS Code, Docker |
+| Applied AI / Data | Pandas, NumPy, scikit-learn, OpenCV, MediaPipe |
 
 ## Featured Projects
 
-### 🗼 [Telecom Infrastructure Planning using Agentic AI — TowerMind](https://github.com/suhanashikalgar/Telecom-Infrastructure)
-An AI-assisted telecom infrastructure planning project exploring data-driven site selection, network hotspot analysis, predictive maintenance, energy optimization, and multi-agent orchestration.
+### 1. [Hang Seng & KOSPI Sentiment Analysis Agent](https://github.com/suhanashikalgar/heng-seng-sentiment-agent)
+A modular Python application that combines social and financial-news signals with quantitative features to study next-session price prediction. Includes separate ingestion, NLP, quantitative modelling, reporting and test modules, plus an offline demo mode.
 
-**Repository technologies and concepts:** Python, DBSCAN, Random Forest, LSTM, Flask, Plotly, LangGraph, RAG.
+**Engineering focus:** Python, API integrations, data pipelines, timestamp alignment, validation, automated tests.
 
-### 📈 [Multi-Source Sentiment & Price Prediction Agent](https://github.com/suhanashikalgar/heng-seng-sentiment-agent)
-A Python research pipeline combining social sentiment, financial news, quantitative features, and walk-forward evaluation for assets across the Hong Kong and South Korean markets. The project emphasizes timestamp alignment and avoiding look-ahead bias.
+### 2. [TowerMind — Telecom Infrastructure Planning](https://github.com/suhanashikalgar/Telecom-Infrastructure)
+A multi-service software prototype for telecom infrastructure planning. It combines a Next.js dashboard, Express API gateway, Python analytics endpoints, query orchestration and a retrieval service.
 
-**Technologies:** Python, Apify, Exa, sentiment analysis, feature engineering, time-series modelling.
+**Engineering focus:** TypeScript, React, Next.js, Node.js, Express, Python, FastAPI, Docker, service integration.
 
-### 👁️ [Computer Vision Experiments](https://github.com/suhanashikalgar/computer-vision)
-A collection of hands-on computer vision and image-processing experiments.
+### 3. [Computer Vision Projects](https://github.com/suhanashikalgar/computer-vision)
+Hands-on computer vision and image-processing experiments.
 
-**Technologies:** Python, OpenCV, MediaPipe, Jupyter Notebook.
+**Engineering focus:** Python, OpenCV, MediaPipe.
 
-### 🌐 [Personal Portfolio Website](https://github.com/suhanashikalgar/PORTFOLIO-WEBSITE)
-A responsive personal portfolio website built to present skills, projects, and contact information with a modern interface.
+### 4. [Personal Portfolio Website](https://github.com/suhanashikalgar/PORTFOLIO-WEBSITE)
+A web project for presenting my work, technical interests and contact information.
 
-**Technologies:** HTML, CSS, JavaScript.
+**Engineering focus:** HTML, CSS, JavaScript.
 
-### 🧮 [Java Calculator](https://github.com/suhanashikalgar/Java-Project_-Calculator)
-A beginner Java project implementing calculator functionality.
+### 5. [Java Calculator](https://github.com/suhanashikalgar/Java-Project_-Calculator)
+A Java application demonstrating foundational programming and application logic.
 
-**Technology:** Java.
-
----
-
-## Other Repositories
-
-I also maintain practice and learning repositories covering **Machine Learning, Deep Learning, Generative AI, Python, Java, C/C++, Data Structures and Algorithms, Web Technologies, and cybersecurity coursework**.
+**Engineering focus:** Java.
 
 [Explore all repositories →](https://github.com/suhanashikalgar?tab=repositories)
-
----
 
 ## Certifications
 
 - **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate**
-- **IBM SkillsBuild — Getting Started with Artificial Intelligence**
 
----
+## Currently Improving
+
+- Data structures and algorithms with Java
+- Object-oriented programming and clean code
+- SQL, relational database design and query optimization
+- REST API development and backend fundamentals
+- Unit testing, Git workflows and CI/CD
+- Practical system design and software architecture
 
 ## GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=suhanashikalgar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suhanashikalgar&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=suhanashikalgar&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suhanashikalgar&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </p>
 
 <p align="center">
   <img width="95%" src="https://streak-stats.demolab.com?user=suhanashikalgar&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
----
-
 ## Let's Connect
 
-I'm happy to connect with developers, AI enthusiasts, recruiters, and people building interesting things.
+I'm interested in connecting with software engineers, mentors, recruiters and people building useful products.
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/suhana-shikalgar/)
-- 🧑‍💻 [GitHub](https://github.com/suhanashikalgar)
+- LinkedIn: [suhana-shikalgar](https://www.linkedin.com/in/suhana-shikalgar/)
+- GitHub: [suhanashikalgar](https://github.com/suhanashikalgar)
+- Email: [suhanashikalgar024@gmail.com](mailto:suhanashikalgar024@gmail.com)
 
-<p align="center">
-  <i>Build with curiosity. Improve with consistency. Create with purpose.</i> ✨
-</p>
+<p align="center"><i>Build thoughtfully. Test thoroughly. Keep learning.</i></p>
