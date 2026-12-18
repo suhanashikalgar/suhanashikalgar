@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/suhana-shikalgar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:suhanashikalgar024@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:suhanashikalgar2@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -98,6 +98,6 @@ I'm interested in connecting with software engineers, mentors, recruiters and pe
 
 - LinkedIn: [suhana-shikalgar](https://www.linkedin.com/in/suhana-shikalgar/)
 - GitHub: [suhanashikalgar](https://github.com/suhanashikalgar)
-- Email: [suhanashikalgar024@gmail.com](mailto:suhanashikalgar024@gmail.com)
+- Email: [suhanashikalgar2@gmail.com](mailto:suhanashikalgar2@gmail.com)
 
 <p align="center"><i>Build thoughtfully. Test thoroughly. Keep learning.</i></p>
