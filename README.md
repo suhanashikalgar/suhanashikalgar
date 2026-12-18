@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/suhana-shikalgar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/suhanashikalgar"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:suhanashikalgar2@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -96,7 +96,7 @@ A Java application demonstrating foundational programming and application logic.
 
 I'm interested in connecting with software engineers, mentors, recruiters and people building useful products.
 
-- LinkedIn: [suhana-shikalgar](https://www.linkedin.com/in/suhana-shikalgar/)
+- LinkedIn: [suhana-shikalgar](https://www.linkedin.com/in/suhanashikalgar)
 - GitHub: [suhanashikalgar](https://github.com/suhanashikalgar)
 - Email: [suhanashikalgar2@gmail.com](mailto:suhanashikalgar2@gmail.com)
 
